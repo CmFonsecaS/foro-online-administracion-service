@@ -2,6 +2,8 @@ package cl.duoc.administracion.model;
 
 import java.time.LocalDateTime;
 
+import org.hibernate.annotations.Formula;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -34,6 +36,10 @@ public class Comentario {
 
     @Column(name = "FECHA_CREACION", insertable = false, updatable = false)
     private LocalDateTime fechaCreacion;
+
+    // Nombre del autor (solo lectura, tabla USUARIOS de usuarios-service)
+    @Formula("(SELECT u.NOMBRE FROM USUARIOS u WHERE u.ID_USUARIO = ID_USUARIO)")
+    private String autor;
 
     // Constructor vacio requerido por JPA
     public Comentario() {
@@ -91,6 +97,10 @@ public class Comentario {
 
     public void setEstado(String estado) {
         this.estado = estado;
+    }
+
+    public String getAutor() {
+        return autor;
     }
 
     public LocalDateTime getFechaCreacion() {

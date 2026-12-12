@@ -8,6 +8,7 @@ public record PublicacionResponse(
     String titulo,
     String contenido,
     Long idUsuario,
+    String autor,
     Long idCategoria,
     String estado,
     LocalDateTime fechaCreacion

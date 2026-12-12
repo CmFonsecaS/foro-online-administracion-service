@@ -150,6 +150,7 @@ public class ComentarioServiceImpl implements ComentarioService {
                 comentario.getContenido(),
                 comentario.getIdPublicacion(),
                 comentario.getIdUsuario(),
+                comentario.getAutor(),
                 comentario.getEstado(),
                 comentario.getFechaCreacion()
         );
