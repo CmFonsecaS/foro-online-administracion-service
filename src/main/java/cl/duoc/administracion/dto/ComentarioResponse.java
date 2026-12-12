@@ -8,6 +8,7 @@ public record ComentarioResponse(
         String contenido,
         Long idPublicacion,
         Long idUsuario,
+        String autor,
         String estado,
         LocalDateTime fechaCreacion
 

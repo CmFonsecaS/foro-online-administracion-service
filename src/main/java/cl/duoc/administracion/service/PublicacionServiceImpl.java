@@ -164,6 +164,7 @@ public class PublicacionServiceImpl implements PublicacionService {
             publicacion.getTitulo(),
             publicacion.getContenido(),
             publicacion.getIdUsuario(),
+            publicacion.getAutor(),
             publicacion.getIdCategoria(),
             publicacion.getEstado(),
             publicacion.getFechaCreacion()
